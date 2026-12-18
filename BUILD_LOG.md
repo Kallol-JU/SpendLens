@@ -21,3 +21,11 @@
 **Learned:** Applying levers sequentially on the remaining cost prevents double-counting caching or batch discounts on models you already recommended replacing. Also noted DeepSeek lists Peak/Off-Peak rates and Groq's Llama models are Enterprise-only ("Contact Sales"), so we used publicly priced open-weight models instead.
 **Stuck on:** Nothing blocking — moving to UI and plain-English AI intake next.
 **Tomorrow:** Build the multi-line workload form with localStorage persistence and the server-side /api/intake LLM endpoint with schema validation, fallback, rate limiting, and a $5/day spend cap.
+
+## Day 4 — 2026-12-18
+
+**Hours worked:** 2
+**Shipped today:** Added Zod schema validation for plain-English LLM intake (`src/lib/llm/schema.ts`), 3 intake validation unit tests (10 total passing tests), per-IP rate limiting + $4.50/day safety cap (`src/lib/llm/guards.ts`), and the `/api/intake` route with clean fallback to manual mode.
+**Learned:** Separating schema validation from the LLM route handler keeps intake tests fast, deterministic, and offline-runnable in CI.
+**Stuck on:** Nothing blocking — frontend form, Results page, and database persistence left for Days 5–6.
+**Tomorrow:** Build the multi-line workload form with localStorage persistence, the Results page with lever breakdown chart, lead capture (DB + Resend), and dynamic OG shareable URLs.

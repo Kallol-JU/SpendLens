@@ -29,3 +29,11 @@
 **Learned:** Separating schema validation from the LLM route handler keeps intake tests fast, deterministic, and offline-runnable in CI.
 **Stuck on:** Nothing blocking — frontend form, Results page, and database persistence left for Days 5–6.
 **Tomorrow:** Build the multi-line workload form with localStorage persistence, the Results page with lever breakdown chart, lead capture (DB + Resend), and dynamic OG shareable URLs.
+
+## Day 4 — 2026-12-18
+
+**Hours worked:** 3
+**Shipped today:** Built Zod schema validation for plain-English LLM intake, 3 validation unit tests (10 total passing), per-IP rate limiting + $4.50/day spend cap (`src/lib/llm/guards.ts`), `/api/intake` with graceful fallback, and the full interactive UI (`WorkloadForm` with localStorage persistence + inferred-field badges, `ResultsView` with lever bar chart + conditional Meterline/efficient CTAs, and `page.tsx`).
+**Learned:** Next.js 16 + React 19 flags synchronous `setState` inside `useEffect`; wrapping `localStorage` hydration in `queueMicrotask` keeps both ESLint and SSR hydration happy.
+**Stuck on:** Nothing blocking — wiring up database persistence, transactional email, and shareable OG report URLs tomorrow.
+**Tomorrow:** Connect Postgres (Supabase/Neon) + Resend email, add lead capture & `/r/[id]` public shareable URL with dynamic `opengraph-image.tsx`, and run customer interviews.

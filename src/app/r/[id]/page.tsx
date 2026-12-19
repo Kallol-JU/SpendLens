@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPublicReportById } from "@/lib/db/reports";
 import { ArrowRight } from "lucide-react";
+export const instant = false;
 
 function formatUsd(n: number): string {
   return new Intl.NumberFormat("en-US", {

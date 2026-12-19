@@ -8,6 +8,7 @@ import {
   PhoneCall,
 } from "lucide-react";
 import { CostReport } from "@/lib/engine/types";
+import { SaveReportForm } from "./SaveReportForm";
 
 function formatUsd(n: number): string {
   return new Intl.NumberFormat("en-US", {
@@ -269,15 +270,7 @@ export function ResultsView({ report, onEdit }: Props) {
       </section>
 
       {/* Placeholder anchor for Day 5 lead capture + shareable URL */}
-      <section
-        id="save-report"
-        className="rounded-2xl border border-dashed border-slate-300 bg-slate-50 p-6 text-center"
-      >
-        <p className="text-sm font-medium text-slate-700">
-          Save &amp; share report (email capture, database storage, and dynamic
-          OG share link) — wiring up next.
-        </p>
-      </section>
+      <SaveReportForm report={report} defaultPriceAlerts={isAlreadyEfficient} />
     </div>
   );
 }

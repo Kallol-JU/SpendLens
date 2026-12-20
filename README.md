@@ -11,6 +11,7 @@ https://github.com/user-attachments/assets/596e3c9e-c4ea-4edf-972c-1baa3002a250
 ## Screenshots
 
 ### Voice & Plain-English Intake
+<<<<<<< HEAD
 
 [public/screenshots/input.png]
 
@@ -21,7 +22,15 @@ https://github.com/user-attachments/assets/596e3c9e-c4ea-4edf-972c-1baa3002a250
 ### Hands-Free Save & Share Form
 
 [public/screenshots/save_form.png]
+=======
+[public/screenshots/input.png]
 
+### Cost Breakdown & Lever Chart
+[public/screenshots/results.png]
+>>>>>>> 1bb6a12f0f3219a9a24601f7b8e11699bcc45022
+
+### Hands-Free Save & Share Form
+[public/screenshots/save_form.png]
 ## Quick Start
 
 ```bash

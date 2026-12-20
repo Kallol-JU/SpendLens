@@ -3,7 +3,7 @@
 SpendLens is a free, no-login LLM API cost optimizer built for **Meterline** (fictional company). Engineering leaders and founders can describe their workload in plain English (or enter exact token volumes) to get a deterministic breakdown of cheaper models, smart routing, prompt caching, batch pricing, and Meterline's flat 20% committed-capacity savings across 6 providers.
 
 **Live URL:** `spendlens-g5e829o8m-kallol-ju.vercel.app`
-**Demo Video:** `<your-demo-video-url>`
+https://github.com/user-attachments/assets/596e3c9e-c4ea-4edf-972c-1baa3002a250
 
 ## Screenshots
 

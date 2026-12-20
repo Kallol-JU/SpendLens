@@ -37,3 +37,19 @@
 **Learned:** Next.js 16 + React 19 flags synchronous `setState` inside `useEffect`; wrapping `localStorage` hydration in `queueMicrotask` keeps both ESLint and SSR hydration happy.
 **Stuck on:** Nothing blocking — wiring up database persistence, transactional email, and shareable OG report URLs tomorrow.
 **Tomorrow:** Connect Postgres (Supabase/Neon) + Resend email, add lead capture & `/r/[id]` public shareable URL with dynamic `opengraph-image.tsx`, and run customer interviews.
+
+## Day 5 — 2026-12-19
+
+**Hours worked:** 5
+**Shipped today:** Set up Supabase Postgres (`reports` table) and Resend email integration, built `src/lib/db/reports.ts`, `POST /api/reports`, `SaveReportForm`, the public PII-stripped `/r/[id]` page, and dynamic `opengraph-image.tsx`. Fixed Next.js 16 Cache Components prerendering on `/r/[id]` (`export const instant = false`).
+**Learned:** Next.js 16.5 enables Cache Components by default, so dynamic DB-backed routes need explicit opt-out for blocking crawler-friendly SSR.
+**Stuck on:** Had a brief Vercel build failure because an older commit redeployed before pushing the `instant = false` fix.
+**Tomorrow:** Write all remaining engineering and entrepreneurial Markdown docs, finalize `CUSTOMER_CONVERSATIONS.md`, run Lighthouse mobile checks, capture screenshots/demo video, and submit.
+
+## Day 6 — 2026-12-20
+
+**Hours worked:** 4
+**Shipped today:** Completed `PROMPTS.md`, `TESTS.md`, `ARCHITECTURE.md`, `GTM.md`, `UNIT_ECONOMICS.md`, `LANDING_COPY.md`, `METRICS.md`, `RETRO.md`, `README.md`, and `CUSTOMER_CONVERSATIONS.md`. Verified green CI on `main` and final live Vercel deployment.
+**Learned:** Documenting unit economics and real user conversations surfaces blind spots (like unused subscription quota vs. pay-per-token API spend) that pure coding never reveals.
+**Stuck on:** Nothing blocking — ready to run final Lighthouse audit, record demo video, and submit.
+**Tomorrow:** Submit Google Form before deadline (Round 1 complete).
